@@ -1,0 +1,1412 @@
+{
+    "think_sentiment": [
+        {
+            "id": "1",
+            "template": "Choose from: {answers}. Based on {modalities}, explain your reasoning in <think></think> and provide the sentiment in <answer></answer>.",
+            "modalities": {
+                "full": "the speaker's expressions, vocal tone, and spoken content",
+                "missing_Visual": "the speaker's vocal tone and spoken content",
+                "missing_Audio": "the speaker's expressions and spoken content",
+                "missing_Text": "the speaker's expressions and vocal tone"
+            },
+            "answers": {
+                "MELD": [
+                    "Positive",
+                    "Negative",
+                    "Neutral"
+                ]
+            }
+        }
+    ],
+    "think_emotion": [
+        {
+            "id": "1",
+            "template": "Choose from: {answers}. Based on {modalities}, reason through your interpretation in <think></think> and write your final answer in <answer></answer>.",
+            "modalities": {
+                "full": "the person's facial expressions, voice tone, and speech",
+                "missing_Visual": "the person's voice tone and speech",
+                "missing_Audio": "the person's facial expressions and speech",
+                "missing_Text": "the person's facial expressions and voice tone"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "2",
+            "template": "What emotion is the person likely expressing? Justify your decision in <think></think> using {modalities}, then select one label in <answer></answer>: {answers}.",
+            "modalities": {
+                "full": "multimodal evidence",
+                "missing_Visual": "auditory and textual evidence",
+                "missing_Audio": "visual and textual evidence",
+                "missing_Text": "visual and auditory evidence"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "3",
+            "template": "What emotion can be inferred from the speaker’s behavior and expression? First explain your reasoning in <think></think> based on {modalities}, then give your answer in <answer></answer>: {answers}.",
+            "modalities": {
+                "full": "visuals, voice, and words",
+                "missing_Visual": "their voice and words",
+                "missing_Audio": "their visuals and words",
+                "missing_Text": "their visuals and voice"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "4",
+            "template": "Using {modalities}, what emotion is being shown? Describe your thought process in <think></think> and select one of: {answers} in <answer></answer>.",
+            "modalities": {
+                "full": "available multimodal cues—tone, expression, body movement, and verbal context",
+                "missing_Visual": "available cues—tone and verbal context",
+                "missing_Audio": "available cues—expression, body movement, and verbal context",
+                "missing_Text": "available cues—tone, expression, and body movement"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "5",
+            "template": "What emotional state are they in? Think through it in <think></think>, considering {modalities}, then write one label in <answer></answer>: {answers}.",
+            "modalities": {
+                "full": "body language, tone, and speech",
+                "missing_Visual": "their tone and speech",
+                "missing_Audio": "their body language and speech",
+                "missing_Text": "their body language and tone"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "6",
+            "template": "Determine the speaker's emotion from {modalities}. In <think>, explain your logic clearly, then pick from: {answers} and enter it in <answer>.",
+            "modalities": {
+                "full": "how they look, sound, and speak",
+                "missing_Visual": "how they sound and speak",
+                "missing_Audio": "how they look and speak",
+                "missing_Text": "how they look and sound"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "7",
+            "template": "Given {modalities}, what emotion is being communicated? Use <think> to break down your reasoning and finalize with one label in <answer>: {answers}.",
+            "modalities": {
+                "full": "the visual, audio, and textual signals in the video",
+                "missing_Visual": "the audio and textual signals in the video",
+                "missing_Audio": "the visual and textual signals in the video",
+                "missing_Text": "the visual and audio signals in the video"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "8",
+            "template": "What emotional state does the person most likely display? Reflect on {modalities} in <think> and select the best matching emotion in <answer>: {answers}.",
+            "modalities": {
+                "full": "their multimodal cues",
+                "missing_Visual": "their auditory and textual cues",
+                "missing_Audio": "their visual and textual cues",
+                "missing_Text": "their visual and auditory cues"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "9",
+            "template": "Based on the multimodal information, what emotion is being shown? Categories to choose from: {answers}. Think through your interpretation in <think> and decide in <answer>.",
+            "modalities": {
+                "full": "all available multimodal information",
+                "missing_Visual": "the available auditory and textual information",
+                "missing_Audio": "the available visual and textual information",
+                "missing_Text": "the available visual and auditory information"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "10",
+            "template": "Considering {modalities}, analyze the emotional state in <think> and choose your final answer in <answer>: {answers}.",
+            "modalities": {
+                "full": "all features shown in the video—facial movements, vocal tone, and speech",
+                "missing_Visual": "all available features—vocal tone and speech",
+                "missing_Audio": "all available features—facial movements and speech",
+                "missing_Text": "all available features—facial movements and vocal tone"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "11",
+            "template": "What emotion are they expressing based on {modalities}? First explain your reasoning in <think>, then summarize your conclusion in <answer>. Your answer must be one of: {answers}.",
+            "modalities": {
+                "full": "the speaker’s expressions, vocal tone, and language",
+                "missing_Visual": "the speaker’s vocal tone and language",
+                "missing_Audio": "the speaker’s expressions and language",
+                "missing_Text": "the speaker’s expressions and vocal tone"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "12",
+            "template": "From the person’s overall behavior—{modalities}—what emotion do you believe they’re experiencing? Justify your view in <think> and give your answer in <answer>. Choose from: {answers}.",
+            "modalities": {
+                "full": "how they look, sound, and what they say",
+                "missing_Visual": "how they sound and what they say",
+                "missing_Audio": "how they look and what they say",
+                "missing_Text": "how they look and sound"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "13",
+            "template": "What is the dominant emotional state expressed by the speaker? Consider {modalities}. Use <think> to explain. Your final label must be one of: {answers}, placed in <answer>.",
+            "modalities": {
+                "full": "expressions, tone, and speech",
+                "missing_Visual": "their tone and speech",
+                "missing_Audio": "their expressions and speech",
+                "missing_Text": "their expressions and tone"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "14",
+            "template": "Review the person's expressions and tone in the video. What emotion are they trying to express? Use <think> to describe your reasoning, and in <answer> choose one from: {answers}.",
+            "modalities": {
+                "full": "their expressions, tone, and speech content",
+                "missing_Visual": "their tone and speech content",
+                "missing_Audio": "their expressions and speech content",
+                "missing_Text": "their expressions and tone"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "15",
+            "template": "From {modalities}, what emotion are they likely feeling? Please reason in <think>, then choose your final label in <answer>. Possible options: {answers}.",
+            "modalities": {
+                "full": "the way the person speaks, looks, and gestures",
+                "missing_Visual": "the way the person speaks",
+                "missing_Audio": "the way the person looks, gestures, and the content of their speech",
+                "missing_Text": "the way the person looks, gestures, and the tone of their voice"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "16",
+            "template": "Determine the person’s emotion from the video. First reflect on {modalities} in <think>, then pick a label from: {answers} and write it in <answer>.",
+            "modalities": {
+                "full": "their multimodal behavior",
+                "missing_Visual": "their auditory and textual behavior",
+                "missing_Audio": "their visual and textual behavior",
+                "missing_Text": "their visual and auditory behavior"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "17",
+            "template": "From {modalities}, infer their emotion. Explain your interpretation step-by-step in <think>, then select one from: {answers} in <answer>.",
+            "modalities": {
+                "full": "the speaker’s appearance, tone, and verbal behavior",
+                "missing_Visual": "the speaker’s tone and verbal behavior",
+                "missing_Audio": "the speaker’s appearance and verbal behavior",
+                "missing_Text": "the speaker’s appearance and tone"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "18",
+            "template": "Your task is to infer the emotion shown. Possible categories: {answers}. First, reason through {modalities} in the <think> section. Then conclude with a final label in <answer>.",
+            "modalities": {
+                "full": "what you see and hear (e.g., expressions, posture, tone, wording)",
+                "missing_Visual": "what you hear (e.g., tone, wording)",
+                "missing_Audio": "what you see and read (e.g., expressions, posture, wording)",
+                "missing_Text": "what you see and hear (e.g., expressions, posture, tone)"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "19",
+            "template": "Based on the speaker’s behavior, choose one emotion from: {answers}. In <think>, describe {modalities}. Then, in <answer>, provide your final label.",
+            "modalities": {
+                "full": "the visual cues (e.g., eye contact, gestures), the vocal tone (e.g., stressed, calm), and the meaning of what is said",
+                "missing_Visual": "the vocal tone (e.g., stressed, calm) and the meaning of what is said",
+                "missing_Audio": "the visual cues (e.g., eye contact, gestures) and the meaning of what is said",
+                "missing_Text": "the visual cues (e.g., eye contact, gestures) and the vocal tone (e.g., stressed, calm)"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "20",
+            "template": "The goal is to infer the person’s emotional state from: {answers}. In the <think> section, describe how {modalities} supports your reasoning. Then write the most likely emotion in <answer>.",
+            "modalities": {
+                "full": "the visual and audio evidence",
+                "missing_Visual": "the audio and textual evidence",
+                "missing_Audio": "the visual and textual evidence",
+                "missing_Text": "the visual and audio evidence"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "21",
+            "template": "You are asked to classify the speaker’s emotion using a multimodal reasoning process. Choose from: {answers}. Explain your decision in <think>, citing {modalities}. End with the emotion label in <answer>.",
+            "modalities": {
+                "full": "the person’s expression, voice, and language",
+                "missing_Visual": "the person’s voice and language",
+                "missing_Audio": "the person’s expression and language",
+                "missing_Text": "the person’s expression and voice"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "22",
+            "template": "Analyze the video content carefully, taking into account {modalities}. Available labels: {answers}. Write your detailed reasoning in <think>, and the final decision in <answer>.",
+            "modalities": {
+                "full": "facial movements, body dynamics, vocal inflections, and linguistic content",
+                "missing_Visual": "vocal inflections and linguistic content",
+                "missing_Audio": "facial movements, body dynamics, and linguistic content",
+                "missing_Text": "facial movements, body dynamics, and vocal inflections"
+            },
+            "answers": {
+                "IEMOCAP": [
+                    "Anger",
+                    "Neutral",
+                    "Sadness",
+                    "Happiness",
+                    "Excited",
+                    "Frustration",
+                    "Surprise",
+                    "Fear",
+                    "Disgust"
+                ],
+                "MC-EIU": [
+                    "happy",
+                    "sad",
+                    "neutral",
+                    "anger",
+                    "surprise",
+                    "fear",
+                    "disgust"
+                ],
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        }
+    ],
+    "think_intent": [
+        {
+            "id": "1",
+            "template": "Choose from: {answers}. Based on {modalities}, explain your reasoning in <think></think> and provide the speaker's intent in <answer></answer>.",
+            "modalities": {
+                "full": "the speaker's expressions, vocal tone, and spoken content",
+                "missing_Visual": "the speaker's vocal tone and spoken content",
+                "missing_Audio": "the speaker's expressions and spoken content",
+                "missing_Text": "the speaker's expressions and vocal tone"
+            },
+            "answers": {
+                "MIntRec2.0": [
+                    "Acknowledge",
+                    "Advise",
+                    "Agree",
+                    "Apologise",
+                    "Arrange",
+                    "Ask for help",
+                    "Asking for opinions",
+                    "Care",
+                    "Comfort",
+                    "Complain",
+                    "Confirm",
+                    "Criticize",
+                    "Doubt",
+                    "Emphasize",
+                    "Explain",
+                    "Flaunt",
+                    "Greet",
+                    "Inform",
+                    "Introduce",
+                    "Invite",
+                    "Joke",
+                    "Leave",
+                    "Oppose",
+                    "Plan",
+                    "Praise",
+                    "Prevent",
+                    "Refuse",
+                    "Taunt",
+                    "Thank",
+                    "Warn"
+                ],
+                "MC-EIU": [
+                    "acknowledging",
+                    "agreeing",
+                    "consoling",
+                    "encouraging",
+                    "neutral",
+                    "questioning",
+                    "suggesting",
+                    "wishing"
+                ]
+            }
+        },
+        {
+            "id": "2",
+            "template": "Labels to choose from: {answers}. Based on {modalities}, explain your reasoning in <think></think> and select the label that best describes the speaker's purpose in <answer></answer>.",
+            "modalities": {
+                "full": "all multimodal cues in the video—such as tone, expressions, and language",
+                "missing_Visual": "all available cues—such as tone and language",
+                "missing_Audio": "all available cues—such as expressions and language",
+                "missing_Text": "all available cues—such as tone and expressions"
+            },
+            "answers": {
+                "MIntRec2.0": [
+                    "Acknowledge",
+                    "Advise",
+                    "Agree",
+                    "Apologise",
+                    "Arrange",
+                    "Ask for help",
+                    "Asking for opinions",
+                    "Care",
+                    "Comfort",
+                    "Complain",
+                    "Confirm",
+                    "Criticize",
+                    "Doubt",
+                    "Emphasize",
+                    "Explain",
+                    "Flaunt",
+                    "Greet",
+                    "Inform",
+                    "Introduce",
+                    "Invite",
+                    "Joke",
+                    "Leave",
+                    "Oppose",
+                    "Plan",
+                    "Praise",
+                    "Prevent",
+                    "Refuse",
+                    "Taunt",
+                    "Thank",
+                    "Warn"
+                ],
+                "MC-EIU": [
+                    "acknowledging",
+                    "agreeing",
+                    "consoling",
+                    "encouraging",
+                    "neutral",
+                    "questioning",
+                    "suggesting",
+                    "wishing"
+                ]
+            }
+        },
+        {
+            "id": "3",
+            "template": "Considering {modalities}, what is the speaker's intention? Use <think></think> to explain and write the answer ({answers}) in <answer></answer>.",
+            "modalities": {
+                "full": "how the person appears, sounds, and speaks",
+                "missing_Visual": "how the person sounds and speaks",
+                "missing_Audio": "how the person appears and speaks",
+                "missing_Text": "how the person appears and sounds"
+            },
+            "answers": {
+                "MIntRec2.0": [
+                    "Acknowledge",
+                    "Advise",
+                    "Agree",
+                    "Apologise",
+                    "Arrange",
+                    "Ask for help",
+                    "Asking for opinions",
+                    "Care",
+                    "Comfort",
+                    "Complain",
+                    "Confirm",
+                    "Criticize",
+                    "Doubt",
+                    "Emphasize",
+                    "Explain",
+                    "Flaunt",
+                    "Greet",
+                    "Inform",
+                    "Introduce",
+                    "Invite",
+                    "Joke",
+                    "Leave",
+                    "Oppose",
+                    "Plan",
+                    "Praise",
+                    "Prevent",
+                    "Refuse",
+                    "Taunt",
+                    "Thank",
+                    "Warn"
+                ],
+                "MC-EIU": [
+                    "acknowledging",
+                    "agreeing",
+                    "consoling",
+                    "encouraging",
+                    "neutral",
+                    "questioning",
+                    "suggesting",
+                    "wishing"
+                ]
+            }
+        },
+        {
+            "id": "4",
+            "template": "Use {modalities} to determine the speaker’s communicative goal. In <think></think>, justify your reasoning. Then select one label in <answer></answer>: {answers}.",
+            "modalities": {
+                "full": "the visual, audio, and verbal information",
+                "missing_Visual": "the audio and verbal information",
+                "missing_Audio": "the visual and verbal information",
+                "missing_Text": "the visual and audio information"
+            },
+            "answers": {
+                "MIntRec2.0": [
+                    "Acknowledge",
+                    "Advise",
+                    "Agree",
+                    "Apologise",
+                    "Arrange",
+                    "Ask for help",
+                    "Asking for opinions",
+                    "Care",
+                    "Comfort",
+                    "Complain",
+                    "Confirm",
+                    "Criticize",
+                    "Doubt",
+                    "Emphasize",
+                    "Explain",
+                    "Flaunt",
+                    "Greet",
+                    "Inform",
+                    "Introduce",
+                    "Invite",
+                    "Joke",
+                    "Leave",
+                    "Oppose",
+                    "Plan",
+                    "Praise",
+                    "Prevent",
+                    "Refuse",
+                    "Taunt",
+                    "Thank",
+                    "Warn"
+                ],
+                "MC-EIU": [
+                    "acknowledging",
+                    "agreeing",
+                    "consoling",
+                    "encouraging",
+                    "neutral",
+                    "questioning",
+                    "suggesting",
+                    "wishing"
+                ]
+            }
+        },
+        {
+            "id": "5",
+            "template": "Analyze what the speaker is trying to achieve—{modalities}. Reflect in <think></think> and give your final intent label in <answer></answer>. Options: {answers}.",
+            "modalities": {
+                "full": "facial cues, tone, and dialogue",
+                "missing_Visual": "tone and dialogue",
+                "missing_Audio": "facial cues and dialogue",
+                "missing_Text": "facial cues and tone"
+            },
+            "answers": {
+                "MIntRec2.0": [
+                    "Acknowledge",
+                    "Advise",
+                    "Agree",
+                    "Apologise",
+                    "Arrange",
+                    "Ask for help",
+                    "Asking for opinions",
+                    "Care",
+                    "Comfort",
+                    "Complain",
+                    "Confirm",
+                    "Criticize",
+                    "Doubt",
+                    "Emphasize",
+                    "Explain",
+                    "Flaunt",
+                    "Greet",
+                    "Inform",
+                    "Introduce",
+                    "Invite",
+                    "Joke",
+                    "Leave",
+                    "Oppose",
+                    "Plan",
+                    "Praise",
+                    "Prevent",
+                    "Refuse",
+                    "Taunt",
+                    "Thank",
+                    "Warn"
+                ],
+                "MC-EIU": [
+                    "acknowledging",
+                    "agreeing",
+                    "consoling",
+                    "encouraging",
+                    "neutral",
+                    "questioning",
+                    "suggesting",
+                    "wishing"
+                ]
+            }
+        }
+    ],
+    "think_multi_emotion": [
+        {
+            "id": "1",
+            "template": "Choose one or more applicable emotions from: {answers}. Based on {modalities}, reason through your interpretation in <think></think> and write your final answer(s) in <answer></answer>. If multiple emotions apply, separate them with a comma.",
+            "modalities": {
+                "full": "the person's facial expressions, voice tone, and speech",
+                "missing_Visual": "the person's voice tone and speech",
+                "missing_Audio": "the person's facial expressions and speech",
+                "missing_Text": "the person's facial expressions and voice tone"
+            },
+            "answers": {
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "2",
+            "template": "What emotion(s) is the person likely expressing? Justify your decision in <think></think> using {modalities}, then select all applicable label(s) in <answer></answer>: {answers}. Separate multiple labels with a comma.",
+            "modalities": {
+                "full": "multimodal evidence",
+                "missing_Visual": "auditory and textual evidence",
+                "missing_Audio": "visual and textual evidence",
+                "missing_Text": "visual and auditory evidence"
+            },
+            "answers": {
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "3",
+            "template": "What emotions can be inferred from the speaker’s behavior and expression? First explain your reasoning in <think></think> based on {modalities}, then give your answer(s) in <answer></answer>: {answers}. If more than one, use a comma to separate them.",
+            "modalities": {
+                "full": "visuals, voice, and words",
+                "missing_Visual": "their voice and words",
+                "missing_Audio": "their visuals and words",
+                "missing_Text": "their visuals and voice"
+            },
+            "answers": {
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "4",
+            "template": "Using {modalities}, what emotion or emotions are being shown? Describe your thought process in <think></think> and select all that apply from: {answers} in <answer></answer>, separating them with a comma.",
+            "modalities": {
+                "full": "available multimodal cues—tone, expression, body movement, and verbal context",
+                "missing_Visual": "available cues—tone and verbal context",
+                "missing_Audio": "available cues—expression, body movement, and verbal context",
+                "missing_Text": "available cues—tone, expression, and body movement"
+            },
+            "answers": {
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        },
+        {
+            "id": "5",
+            "template": "What emotional state(s) are they in? Think through it in <think></think>, considering {modalities}, then write the applicable label(s) in <answer></answer>: {answers}. Use commas for multiple labels.",
+            "modalities": {
+                "full": "body language, tone, and speech",
+                "missing_Visual": "their tone and speech",
+                "missing_Audio": "their body language and speech",
+                "missing_Text": "their body language and tone"
+            },
+            "answers": {
+                "MAFW": [
+                    "anger",
+                    "anxiety",
+                    "contempt",
+                    "disappointment",
+                    "disgust",
+                    "fear",
+                    "happiness",
+                    "helplessness",
+                    "neutral",
+                    "sadness",
+                    "surprise"
+                ]
+            }
+        }
+    ]
+}

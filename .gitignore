@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+train/.env
+train/.env.*
+!train/.env.template
+!.env.example
+*.key
+*.pem
+
+# Model and training artifacts
+checkpoints/
+models/
+outputs/
+results/
+train/results/
+train/output/
+train/wandb/
+wandb/
+runs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Evaluation artifacts
+train/script_eval/results/
+eval/EMO_eval/**/results/
+eval/EMO_eval/**/train_output/
+eval/EMO_eval/**/multikw_out/
+eval/EMO_eval/**/_multikw_logs/
+*_predictions.jsonl
+*_clean.jsonl
+*_pending.jsonl
+*_metrics_report.txt
+*_confusion_matrix.png
+processing.log
+
+# Temporary video/data reports
+train/util/video_check_report*/
+tmp/
+*.log
+
+# Editor and OS files
+AGENTS.md
+.vscode/
+.idea/
+.DS_Store
